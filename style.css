@@ -1,0 +1,21 @@
+:root{--bg:#121a10;--panel:#1a2416;--ink:#efe6cc;--dim:#b9ae8e;--gold:#d8c37a;--rule:rgba(216,195,122,.35)}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;
+  background:radial-gradient(ellipse at top,#2b3a20 0%,var(--bg) 60%) fixed}
+main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
+.mark{text-align:center;color:var(--gold);font-size:34px;line-height:1}
+h1{font-weight:normal;text-align:center;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  font-size:clamp(30px,8vw,46px);margin:10px 0 0}
+.sub{text-align:center;font-style:italic;color:var(--dim);margin:2px 0 6px}
+.orn{text-align:center;color:var(--rule);letter-spacing:.5em;margin:6px 0 28px}
+h2{font-weight:normal;color:var(--gold);letter-spacing:.06em;font-size:21px;margin:32px 0 6px;
+  border-bottom:1px solid var(--rule);padding-bottom:4px}
+p,li{color:var(--ink)}
+.dim{color:var(--dim)}
+a{color:var(--gold)}
+ul{padding-left:22px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:6px 22px 14px;margin-top:18px}
+nav{text-align:center;margin-top:36px;font-size:16px}
+nav a{margin:0 10px}
+footer{text-align:center;color:var(--dim);font-size:14px;margin-top:40px}
