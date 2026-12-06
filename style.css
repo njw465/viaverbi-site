@@ -1,21 +1,78 @@
-:root{--bg:#121a10;--panel:#1a2416;--ink:#efe6cc;--dim:#b9ae8e;--gold:#d8c37a;--rule:rgba(216,195,122,.35)}
+/* Via Verbi website. Fonts are served from this site (Cormorant, SIL Open Font License); nothing is loaded from elsewhere. */
+@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-Medium.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-SemiBold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant SC";src:url(fonts/CormorantSC-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+
+:root{--bg:#14121b;--panel:#1d1a28;--ink:#efe6cc;--dim:#b9ae8e;--gold:#d8c37a;--violet:#b9a7ec;--rule:rgba(216,195,122,.3)}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;
-  background:radial-gradient(ellipse at top,#2b3a20 0%,var(--bg) 60%) fixed}
-main{max-width:680px;margin:0 auto;padding:48px 20px 64px}
-.mark{text-align:center;color:var(--gold);font-size:34px;line-height:1}
-h1{font-weight:normal;text-align:center;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
-  font-size:clamp(30px,8vw,46px);margin:10px 0 0}
-.sub{text-align:center;font-style:italic;color:var(--dim);margin:2px 0 6px}
-.orn{text-align:center;color:var(--rule);letter-spacing:.5em;margin:6px 0 28px}
-h2{font-weight:normal;color:var(--gold);letter-spacing:.06em;font-size:21px;margin:32px 0 6px;
-  border-bottom:1px solid var(--rule);padding-bottom:4px}
-p,li{color:var(--ink)}
-.dim{color:var(--dim)}
+body{font-family:"Cormorant",Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6;
+  background:radial-gradient(ellipse 90% 60% at 50% 0,#2a2445 0%,var(--bg) 70%) no-repeat,var(--bg)}
+main{max-width:1000px;margin:0 auto;padding:48px 22px 64px}
+.narrow{max-width:720px;margin-left:auto;margin-right:auto}
 a{color:var(--gold)}
-ul{padding-left:22px}
-.card{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:6px 22px 14px;margin-top:18px}
-nav{text-align:center;margin-top:36px;font-size:16px}
+b,strong{font-weight:700}
+
+/* masthead */
+.mark{text-align:center;color:var(--gold);font-size:34px;line-height:1}
+h1{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;text-align:center;letter-spacing:.14em;color:var(--gold);
+  font-size:clamp(38px,9vw,60px);margin:10px 0 0;line-height:1.1}
+.sub{text-align:center;font-style:italic;color:var(--dim);margin:4px 0 6px;font-size:23px}
+.orn{text-align:center;color:var(--rule);letter-spacing:.5em;margin:8px 0 30px}
+
+/* headings and text */
+h2{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.06em;font-size:29px;line-height:1.2;margin:0 0 10px}
+h3{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.05em;font-size:21px;margin:26px 0 4px}
+p{margin:0 0 14px}
+.lead{font-size:23px;line-height:1.55}
+.dim{color:var(--dim)}
+.kicker{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;letter-spacing:.16em;font-size:14px;color:var(--violet);margin:0 0 4px}
+ul{padding-left:22px;margin:0 0 14px}
+li{margin:0 0 6px}
+blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:2px solid var(--rule);font-style:italic;color:var(--ink)}
+blockquote cite{display:block;font-style:normal;color:var(--dim);font-size:17px;margin-top:4px}
+hr.rule{border:0;border-top:1px solid var(--rule);margin:56px 0}
+
+/* phone screenshots */
+.shot{margin:0;text-align:center}
+.shot img{display:block;width:100%;height:auto;border-radius:26px;border:6px solid #08070c;
+  box-shadow:0 0 0 1px rgba(216,195,122,.25),0 18px 50px rgba(0,0,0,.55);background:#000}
+.shot figcaption{font-style:italic;color:var(--dim);font-size:16.5px;line-height:1.35;margin-top:12px}
+.shot a{display:block}
+
+/* opening: words beside the home screen */
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);gap:48px;align-items:center;margin:8px 0 0}
+.hero .shot{max-width:300px;justify-self:center}
+
+/* a feature: text beside one or two screens, alternating sides */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;margin:0}
+.feat.flip .feat-text{order:2}
+.feat .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:18px;max-width:460px;justify-self:center;width:100%}
+.feat .shots.one{max-width:270px}
+
+/* panels */
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:22px 26px 10px}
+.card h2{font-size:26px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 0}
+.principles div{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;font-size:17.5px;line-height:1.45}
+.principles b{display:block;font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.05em;font-size:18px;margin-bottom:2px}
+.sources dt{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.04em;margin-top:12px}
+.sources dd{margin:0 0 4px}
+
+.avail{text-align:center;margin-top:8px}
+.avail p{font-size:22px}
+nav{text-align:center;margin-top:40px;font-size:18px}
 nav a{margin:0 10px}
-footer{text-align:center;color:var(--dim);font-size:14px;margin-top:40px}
+footer{text-align:center;color:var(--dim);font-size:16px;margin-top:30px}
+
+@media (max-width:760px){
+  body{font-size:19px}
+  .hero,.feat{grid-template-columns:1fr;gap:28px}
+  .feat.flip .feat-text{order:0}
+  .hero .shot{max-width:250px}
+  .cols{grid-template-columns:1fr}
+  .principles{grid-template-columns:1fr 1fr}
+  hr.rule{margin:44px 0}
+}
