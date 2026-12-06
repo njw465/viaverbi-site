@@ -1,78 +1,99 @@
-/* Via Verbi website. Fonts are served from this site (Cormorant, SIL Open Font License); nothing is loaded from elsewhere. */
-@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-Medium.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
-@font-face{font-family:"Cormorant";src:url(fonts/CormorantGaramond-SemiBold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:"Cormorant SC";src:url(fonts/CormorantSC-SemiBold.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap}
+/* Via Verbi website. The same lettering as the app (Cormorant Garamond and Cormorant SC, SIL Open Font License),
+   served from this site with the app's own size settings; nothing is loaded from anywhere else. */
+@font-face{font-family:'Cormorant Text';font-style:normal;font-weight:400;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-400.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Text';font-style:normal;font-weight:500;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-500.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Text';font-style:normal;font-weight:600;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-600.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Text';font-style:normal;font-weight:700;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-700.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Text';font-style:italic;font-weight:400;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-400i.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Text';font-style:italic;font-weight:600 700;font-display:swap;size-adjust:113%;src:url(fonts/cormorant-garamond-600i.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Head';font-style:normal;font-weight:500;font-display:swap;size-adjust:115%;src:url(fonts/cormorant-sc-500.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Head';font-style:normal;font-weight:600;font-display:swap;size-adjust:115%;src:url(fonts/cormorant-sc-600.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Head';font-style:normal;font-weight:700;font-display:swap;size-adjust:115%;src:url(fonts/cormorant-sc-700.woff2) format('woff2')}
+@font-face{font-family:'Cormorant SC';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-sc-600.woff2) format('woff2')}
 
-:root{--bg:#14121b;--panel:#1d1a28;--ink:#efe6cc;--dim:#b9ae8e;--gold:#d8c37a;--violet:#b9a7ec;--rule:rgba(216,195,122,.3)}
+:root{--s0:#0d0b13;--s1:#16131f;--s2:#221d31;--acc-rgb:236,200,110;--gold:#d8b864;--gold-bright:#f1dc9e;--text-warm:#f3ead3;--text-dim:#b3a684}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--bg);color:var(--ink)}
-body{font-family:"Cormorant",Georgia,"Times New Roman",serif;font-size:20px;line-height:1.6;
-  background:radial-gradient(ellipse 90% 60% at 50% 0,#2a2445 0%,var(--bg) 70%) no-repeat,var(--bg)}
-main{max-width:1000px;margin:0 auto;padding:48px 22px 64px}
-.narrow{max-width:720px;margin-left:auto;margin-right:auto}
-a{color:var(--gold)}
-b,strong{font-weight:700}
-
-/* masthead */
-.mark{text-align:center;color:var(--gold);font-size:34px;line-height:1}
-h1{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;text-align:center;letter-spacing:.14em;color:var(--gold);
-  font-size:clamp(38px,9vw,60px);margin:10px 0 0;line-height:1.1}
-.sub{text-align:center;font-style:italic;color:var(--dim);margin:4px 0 6px;font-size:23px}
-.orn{text-align:center;color:var(--rule);letter-spacing:.5em;margin:8px 0 30px}
-
-/* headings and text */
-h2{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.06em;font-size:29px;line-height:1.2;margin:0 0 10px}
-h3{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.05em;font-size:21px;margin:26px 0 4px}
+html{background:var(--s0)}
+body{margin:0;color:var(--text-warm);font-family:'Cormorant Text',Georgia,serif;font-size:18px;line-height:1.62;
+  background:radial-gradient(120% 70% at 50% 0%,var(--s2) 0%,var(--s1) 45%,var(--s0) 100%) no-repeat,var(--s0)}
+main{max-width:820px;margin:0 auto;padding:40px 28px 56px}
+a{color:var(--gold-bright)}
 p{margin:0 0 14px}
-.lead{font-size:23px;line-height:1.55}
-.dim{color:var(--dim)}
-.kicker{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;letter-spacing:.16em;font-size:14px;color:var(--violet);margin:0 0 4px}
-ul{padding-left:22px;margin:0 0 14px}
-li{margin:0 0 6px}
-blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:2px solid var(--rule);font-style:italic;color:var(--ink)}
-blockquote cite{display:block;font-style:normal;color:var(--dim);font-size:17px;margin-top:4px}
-hr.rule{border:0;border-top:1px solid var(--rule);margin:56px 0}
+i{font-style:italic}
 
-/* phone screenshots */
-.shot{margin:0;text-align:center}
-.shot img{display:block;width:100%;height:auto;border-radius:26px;border:6px solid #08070c;
-  box-shadow:0 0 0 1px rgba(216,195,122,.25),0 18px 50px rgba(0,0,0,.55);background:#000}
-.shot figcaption{font-style:italic;color:var(--dim);font-size:16.5px;line-height:1.35;margin-top:12px}
-.shot a{display:block}
+/* ---- the heading, as on the app's home screen: the emblem in a glory of gold rays, the name, the motto */
+.masthead{text-align:center;margin:0 0 34px}
+.vv-glory{position:relative;width:var(--gw);height:var(--gw);display:flex;align-items:center;justify-content:center;margin:0 auto;pointer-events:none;--gw:210px}
+.vv-glory::before{content:"";position:absolute;inset:4%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,232,160,.62) 0%,rgba(236,196,104,.30) 34%,rgba(236,196,104,0) 68%)}
+.vv-rays{position:absolute;inset:-8%;border-radius:50%;
+  background:repeating-conic-gradient(from 0deg,rgba(240,204,112,.55) 0deg 2.6deg,rgba(240,204,112,0) 3.2deg 15deg);
+  -webkit-mask-image:radial-gradient(circle,#000 16%,rgba(0,0,0,.55) 36%,transparent 70%);
+          mask-image:radial-gradient(circle,#000 16%,rgba(0,0,0,.55) 36%,transparent 70%);
+  animation:vvGlory 120s linear infinite}
+.vv-rays.b{inset:6%;transform:rotate(7.5deg);animation-direction:reverse;opacity:.8;
+  background:repeating-conic-gradient(from 0deg,rgba(255,226,150,.6) 0deg 5deg,rgba(255,226,150,0) 6deg 15deg)}
+@keyframes vvGlory{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.vv-rays{animation:none}}
+.vv-emblem{position:relative;height:80%;aspect-ratio:421/560;background:url(img/emblem.webp) center/contain no-repeat;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.ts-title{font-family:'Cormorant SC',serif;font-weight:600;font-size:64px;line-height:1;letter-spacing:.06em;margin:4px 0 6px;color:var(--gold-bright)}
+.ts-sub{font-family:'Cormorant Text',serif;font-style:italic;font-size:22px;color:var(--text-dim);margin:0}
+.masthead .page{font-family:'Cormorant Head',serif;font-weight:600;font-size:19px;letter-spacing:.08em;color:var(--text-warm);margin:16px 0 0}
 
-/* opening: words beside the home screen */
-.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);gap:48px;align-items:center;margin:8px 0 0}
-.hero .shot{max-width:300px;justify-self:center}
+/* ---- the introduction */
+.intro{margin:0 0 10px;font-size:19.5px}
+.intro p:last-child{color:var(--text-dim);font-style:italic}
 
-/* a feature: text beside one or two screens, alternating sides */
-.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:center;margin:0}
-.feat.flip .feat-text{order:2}
-.feat .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:18px;max-width:460px;justify-self:center;width:100%}
-.feat .shots.one{max-width:270px}
+/* ---- each feature: its words, and one screen beside them */
+h2{font-family:'Cormorant Head',serif;font-weight:600;font-size:24px;letter-spacing:.06em;color:var(--gold-bright);line-height:1.2;margin:0 0 10px}
+.feature{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:44px;align-items:start;padding:36px 0;border-top:1px solid rgba(var(--acc-rgb),.22)}
+.feature.text-only{grid-template-columns:minmax(0,1fr)}
+.feature .words{padding-top:6px}
+.shot{margin:0}
+.shot img{display:block;width:100%;height:auto;border-radius:22px;border:5px solid #08070c;background:#000;
+  box-shadow:0 0 0 1px rgba(var(--acc-rgb),.28),0 14px 40px rgba(0,0,0,.55)}
+.shot figcaption{font-style:italic;color:var(--text-dim);font-size:15px;line-height:1.35;text-align:center;margin-top:10px}
 
-/* panels */
-.card{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:22px 26px 10px}
-.card h2{font-size:26px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 0}
-.principles div{background:var(--panel);border:1px solid var(--rule);border-radius:12px;padding:14px 16px;font-size:17.5px;line-height:1.45}
-.principles b{display:block;font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.05em;font-size:18px;margin-bottom:2px}
-.sources dt{font-family:"Cormorant SC","Cormorant",Georgia,serif;font-weight:600;color:var(--gold);letter-spacing:.04em;margin-top:12px}
-.sources dd{margin:0 0 4px}
+/* ---- the gallery */
+.gallery{padding:34px 0 0;border-top:1px solid rgba(var(--acc-rgb),.22)}
+.gallery .note{font-style:italic;color:var(--text-dim);margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}
+.grid a{display:block;color:inherit;text-decoration:none}
+.grid .shot img{border-radius:16px;border-width:4px;transition:transform .2s}
+.grid a:hover img,.grid a:focus-visible img{transform:translateY(-3px)}
+.grid .shot figcaption{font-size:14.5px}
 
-.avail{text-align:center;margin-top:8px}
-.avail p{font-size:22px}
-nav{text-align:center;margin-top:40px;font-size:18px}
+/* the gallery's viewer: one screen at a time, larger */
+.viewer{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;gap:14px;padding:20px;background:rgba(6,5,9,.92)}
+.viewer.open{display:flex}
+.viewer figure{margin:0;display:flex;flex-direction:column;align-items:center;max-height:100%}
+.viewer img{max-height:calc(100vh - 90px);max-width:min(440px,78vw);width:auto;height:auto;border-radius:22px;border:5px solid #08070c;box-shadow:0 0 0 1px rgba(var(--acc-rgb),.3)}
+.viewer figcaption{font-style:italic;color:var(--text-dim);margin-top:10px;text-align:center}
+.viewer button{flex:0 0 auto;width:46px;height:46px;border-radius:50%;border:1px solid rgba(var(--acc-rgb),.45);background:rgba(var(--acc-rgb),.1);
+  color:var(--gold-bright);font-family:'Cormorant Text',serif;font-size:28px;line-height:1;cursor:pointer}
+.viewer .x{position:absolute;top:16px;right:16px;font-size:22px}
+
+/* ---- the foot of the page */
+nav{text-align:center;margin-top:44px;font-size:18px}
 nav a{margin:0 10px}
-footer{text-align:center;color:var(--dim);font-size:16px;margin-top:30px}
+footer{text-align:center;color:var(--text-dim);font-size:15px;margin-top:22px}
 
-@media (max-width:760px){
-  body{font-size:19px}
-  .hero,.feat{grid-template-columns:1fr;gap:28px}
-  .feat.flip .feat-text{order:0}
-  .hero .shot{max-width:250px}
-  .cols{grid-template-columns:1fr}
-  .principles{grid-template-columns:1fr 1fr}
-  hr.rule{margin:44px 0}
+/* ---- the privacy page */
+.doc{max-width:680px;margin:0 auto}
+.doc h2{font-size:21px;margin:30px 0 6px}
+.dim{color:var(--text-dim)}
+
+@media (max-width:820px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  main{padding:28px 18px 44px}
+  .vv-glory{--gw:160px}
+  .ts-title{font-size:48px}
+  .feature{grid-template-columns:1fr;gap:22px;padding:28px 0}
+  .feature .shot{width:220px;margin:0 auto}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
+  .viewer button.prev,.viewer button.next{position:absolute;bottom:18px}
+  .viewer button.prev{left:calc(50% - 58px)} .viewer button.next{right:calc(50% - 58px)}
+  .viewer img{max-height:calc(100vh - 150px)}
 }
